@@ -21,6 +21,7 @@ import ResetPassword from "@/pages/reset-password";
 import BottomNav from "@/components/bottom-nav";
 import AiAssistant from "@/components/ai-assistant";
 import CookieBanner from "@/components/cookie-banner";
+import FlyerBanner from "@/components/flyer-banner";
 import AuthCallback from "@/pages/AuthCallback";
 import SellerOrders from "@/pages/seller-orders";
 import Store from "@/pages/store";
@@ -121,6 +122,7 @@ function AppShell() {
       </main>
       <AiAssistant />
       <CookieBanner />
+      <FlyerBanner />
       <Toaster />
     </>
   );
