@@ -17,6 +17,7 @@ import HeaderCartButton from "@/components/header-cart-button";
 import { flyToCart } from "@/lib/cart-feedback";
 import SaveToBoardModal from "@/components/save-to-board-modal";
 import AuthModal from "@/components/auth-modal";
+import DeliveryStrip from "@/components/delivery-strip";
 import {
   Search, ShoppingBag, Plus, Star, BadgeCheck, Flame, Sparkles,
   ChevronRight, Bookmark, Heart, LogIn, CheckCircle2, Play,
@@ -541,6 +542,8 @@ export default function Home() {
         </AnimatePresence>
       </div>
 
+      <DeliveryStrip />
+
       {/* Sticky header */}
       <header className="sticky top-0 z-40 bg-background/95 backdrop-blur-md border-b border-border shrink-0">
         <div className="max-w-7xl mx-auto px-4 h-14 flex items-center gap-3">
@@ -819,4 +822,4 @@ export default function Home() {
       <AuthModal open={showAuth} onClose={() => setShowAuth(false)} defaultMode={authMode} />
     </div>
   );
-              }
+      }
