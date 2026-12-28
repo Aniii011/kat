@@ -41,6 +41,7 @@ import Terms from "@/pages/terms";
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
 import { initAnalytics, trackPageView } from "@/lib/analytics";
+import { InstallPrompt } from "@/components/install-prompt";
 
 const queryClient = new QueryClient();
 
@@ -121,6 +122,7 @@ function AppShell() {
         <Router />
       </main>
       <AiAssistant />
+      <InstallPrompt />
       <CookieBanner />
       <FlyerBanner />
       <Toaster />
